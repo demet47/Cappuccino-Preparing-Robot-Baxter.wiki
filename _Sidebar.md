@@ -1,3 +1,3 @@
 ### 📋 Meeting Notes 
-- [14/02/2023](https://github.com/demet47/Cappuccino-Preparing-Robot-Baxter/wiki/MEETING-NOTES-1
+- [14/02/2023](https://github.com/demet47/Cappuccino-Preparing-Robot-Baxter/wiki/MEETING-NOTES-1)
 - [22/02/2023](https://github.com/demet47/Cappuccino-Preparing-Robot-Baxter/wiki/22-Feb-2023)
