@@ -5,6 +5,7 @@
 
 ### 📚 Beneficial Papers
 - [CNP](http://proceedings.mlr.press/v80/garnelo18a/garnelo18a.pdf)
+- [CNMP](http://roboticsproceedings.org/rss15/p71.pdf)
 
 ### 👀 Useful Links
 - [Machine Learning Lecture 26 "Gaussian Processes" -Cornell CS4780 SP17](https://www.youtube.com/watch?v=R-NUdqxKjos)
