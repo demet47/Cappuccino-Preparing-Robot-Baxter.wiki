@@ -7,4 +7,6 @@
 - [CNP](http://proceedings.mlr.press/v80/garnelo18a/garnelo18a.pdf)
 
 ### 👀 Useful Links
-- [Video Links](https://github.com/demet47/Cappuccino-Preparing-Robot-Baxter/wiki/Useful-Links)
+- [Machine Learning Lecture 26 "Gaussian Processes" -Cornell CS4780 SP17](https://www.youtube.com/watch?v=R-NUdqxKjos)
+- [Gaussian Processes](https://www.youtube.com/watch?v=UBDgSHPxVME)
+- [But what is a neural network? | Chapter 1, Deep learning](https://www.youtube.com/watch?v=aircAruvnKk&list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi)
