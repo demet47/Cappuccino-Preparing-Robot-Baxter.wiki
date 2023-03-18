@@ -1,0 +1,2 @@
+- [Link](https://gist.github.com/xynova/87beae35688476efb2ee290d3926f5bb) for installing Ubuntu 16.04 to install ROS Kinetic
+- [Link] (http://wiki.ros.org/kinetic/Installation/Ubuntu) for installing ROS Kinetic
