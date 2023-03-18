@@ -15,3 +15,4 @@
 
 ### Note Scribbles
 - [ChatGPT question-answer](https://github.com/demet47/Cappuccino-Preparing-Robot-Baxter/wiki/ChatGPT)
+- [Installing Baxter Simulator on Windows 10](https://github.com/demet47/Cappuccino-Preparing-Robot-Baxter/wiki/Installing-Simulator-for-Baxter)
