@@ -12,7 +12,11 @@
 - [Machine Learning Lecture 26 "Gaussian Processes" -Cornell CS4780 SP17](https://www.youtube.com/watch?v=R-NUdqxKjos)
 - [Gaussian Processes](https://www.youtube.com/watch?v=UBDgSHPxVME)
 - [But what is a neural network? | Chapter 1, Deep learning](https://www.youtube.com/watch?v=aircAruvnKk&list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi)
-
+- [A Brief Intro to Deep Learning (MIT)](https://www.youtube.com/watch?v=7sB052Pz0sQ&list=PLtBw6njQRU-rwp5__7C0oIVt26ZgjG9NI&index=3)
+- [RNN and Transformers (MIT)](https://www.youtube.com/watch?v=QvkQ1B3FBqA&list=PLtBw6njQRU-rwp5__7C0oIVt26ZgjG9NI&index=4)
+- [CNN (MIT)](https://www.youtube.com/watch?v=uapdILWYTzE&list=PLtBw6njQRU-rwp5__7C0oIVt26ZgjG9NI&index=5)
+- [Deep Generative Modeling (MIT)](https://www.youtube.com/watch?v=QcLlc9lj2hk&list=PLtBw6njQRU-rwp5__7C0oIVt26ZgjG9NI&index=6)
+- [RL (MIT)](https://www.youtube.com/watch?v=-WbN61qtTGQ&list=PLtBw6njQRU-rwp5__7C0oIVt26ZgjG9NI&index=7)
 ### Note Scribbles
 - [ChatGPT question-answer](https://github.com/demet47/Cappuccino-Preparing-Robot-Baxter/wiki/ChatGPT)
 - [Installing Baxter Simulator on Windows 10](https://github.com/demet47/Cappuccino-Preparing-Robot-Baxter/wiki/Installing-Simulator-for-Baxter)
