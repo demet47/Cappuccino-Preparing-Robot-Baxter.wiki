@@ -17,6 +17,7 @@
 - [CNN (MIT)](https://www.youtube.com/watch?v=uapdILWYTzE&list=PLtBw6njQRU-rwp5__7C0oIVt26ZgjG9NI&index=5)
 - [Deep Generative Modeling (MIT)](https://www.youtube.com/watch?v=QcLlc9lj2hk&list=PLtBw6njQRU-rwp5__7C0oIVt26ZgjG9NI&index=6)
 - [RL (MIT)](https://www.youtube.com/watch?v=-WbN61qtTGQ&list=PLtBw6njQRU-rwp5__7C0oIVt26ZgjG9NI&index=7)
+- [Pybullet begginer video](https://www.youtube.com/watch?v=kZxPaGdoSJY)
 ### Note Scribbles
 - [ChatGPT question-answer](https://github.com/demet47/Cappuccino-Preparing-Robot-Baxter/wiki/ChatGPT)
 - [Installing Baxter Simulator on Windows 10](https://github.com/demet47/Cappuccino-Preparing-Robot-Baxter/wiki/Installing-Simulator-for-Baxter)
