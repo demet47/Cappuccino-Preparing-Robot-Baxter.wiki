@@ -17,3 +17,8 @@ bash baxter.sh
 rosrun baxter_tools enable_robot.py -d
 rosrun baxter_tools enable_robot.py -e
 ```
+
+## Installed Applications
+- Intel RealSense Viewer
+- Depth Quality Tool for Intel RealSense Cameras
+PS: The drivers for the RealSense camera are automatically installed as soon as you connect it to your Windows PC. You don't need to worry about any related installations.
